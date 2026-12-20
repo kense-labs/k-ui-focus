@@ -1,0 +1,8 @@
+{
+  "scope": "焦点导航环引擎，支持正反向 Tab 遍历、禁用项跳过与边界循环策略，禁止将焦点落入禁用节点。",
+  "domain": "节点总数、当前焦点、禁用位掩码与移动方向共 48 组焦点跳转验证。",
+  "mutant": [
+    "    if core::is_enabled(enabled_mask, cand) {",
+    "    if cand >= 0 {"
+  ]
+}
