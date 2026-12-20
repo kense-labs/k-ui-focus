@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `b51b9d4f9b51ed6aaf6e41b6bdb1c3a2782c1c0a`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `ff46bb6b4ad9822b51d6b247a60bd2627e9a76d5`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为焦点导航环引擎，支持正反向 Tab 遍历、禁用项跳过与边界循环策略，禁止将焦点落入禁用节点。
 - [独立判据及枚举](model.k) 生成 48 个观察值，期望为真的有 24 个，为假的有 24 个。
 - 输入边界为节点总数、当前焦点、禁用位掩码与移动方向共 48 组焦点跳转验证。
-- 契约文件 SHA-256 为 `b4eb55de841153abd4d35402f81424bbce51852d3e034597f264aaef97bb9efe`。
+- 契约文件 SHA-256 为 `6b026102e1c1a8e1ae7a67e9a1a9fa85c5fad07a4b49162b1ed6284e5f6d3bce`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `    if core::is_enabled(enabled_mask, cand) {` 改为 `    if cand >= 0 {` 后，第 0 号观察值出现反例。预期 0，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `    if ui_focus_core::is_enabled(enabled_mask, cand) {` 改为 `    if cand >= 0 {` 后，第 0 号观察值出现反例。预期 0，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 

@@ -1,6 +1,6 @@
 # k-ui-focus
 
-K1207 · 焦点导航 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1207 · 焦点导航 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 焦点导航环引擎，支持正反向 Tab 遍历、禁用项跳过与边界循环策略，禁止将焦点落入禁用节点。
 
@@ -11,7 +11,7 @@ K1207 · 焦点导航 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ui_focus;`：
 
 ```sh
-k add kense-labs/k-ui-focus --version "^0.1.0"
+k add kense-labs/k-ui-focus --version "^0.1.1"
 k lock
 k audit
 ```
