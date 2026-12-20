@@ -12,5 +12,11 @@ fn main() {
 
     let r2 = ui_focus::move_focus(4, 0, 9, -1);
     assert(r2.ok && r2.next_index == 3 && r2.steps == 1);
+    assert(ui_focus::focus_diagnostic(0) == "ok");
+    assert(ui_focus::focus_diagnostic(1) == "invalid_focus_ring");
+    assert(ui_focus::focus_diagnostic(2) == "no_focusable_target");
+    assert(ui_focus::focus_diagnostic(99) == "unknown_error");
+    let cov_r_1 = ui_focus::move_focus(0, 0, 9, 1);
+    assert(!cov_r_1.ok && cov_r_1.rc == 1);
     print("E2E OK");
 }
