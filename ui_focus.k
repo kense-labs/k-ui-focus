@@ -1,7 +1,7 @@
 namespace ui_focus;
 
 import std;
-import .internal.core;
+import .internal.ui_focus_core;
 
 struct FocusResult {
     ok:         bool = false,
@@ -24,7 +24,7 @@ fn move_focus(count: i64, current: i64, enabled_mask: i64, delta: i64) -> FocusR
     for step in 1..(count + 1) {
         let raw = current + delta * step;
         let cand = ((raw % count) + count) % count;
-        if core::is_enabled(enabled_mask, cand) {
+        if ui_focus_core::is_enabled(enabled_mask, cand) {
             return FocusResult { ok: true, rc: 0, next_index: cand, steps: step };
         }
     }

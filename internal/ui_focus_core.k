@@ -1,4 +1,4 @@
-namespace core;
+namespace ui_focus_core;
 
 fn bit_at(idx: i64) -> i64 {
     var v: i64 = 1;
